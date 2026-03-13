@@ -1,0 +1,16 @@
+PODS:
+  - Kingfisher (8.6.1)
+
+DEPENDENCIES:
+  - Kingfisher
+
+SPEC REPOS:
+  trunk:
+    - Kingfisher
+
+SPEC CHECKSUMS:
+  Kingfisher: 7ac7a7288653787a54206b11a3c74f49ab650f1f
+
+PODFILE CHECKSUM: 56c6617bd2eee6aa546b535db0eef4883af946ee
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,6 @@
+framework module Pods_Work1_Car {
+  umbrella header "Pods-Work1_Car-umbrella.h"
+
+  export *
+  module * { export * }
+}
